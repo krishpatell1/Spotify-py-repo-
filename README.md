@@ -1,4 +1,7 @@
-•	Analyzed Spotify user listening data using Python and the Spotipy library to access the Spotify API and explore trends in song popularity and audio features
-•	Cleaned and transformed organized raw data to improve data consistency and make the data easier to analyze
-•	Built an interactive visualization and dashboard using Streamlit to examine relationships between listening behavior and song attributes
+A Python-based data analysis project that uses the Spotify Web API to explore listening behavior, top artists, top tracks, and audio features. This project demonstrates API integration, data handling, and exploratory analysis using Python.
 
+This project connects to the Spotify API to retrieve user listening data and analyze trends such as:
+- Top tracks and artists
+- Audio features (danceability, energy, valence, etc.)
+- Listening patterns and preferences
+The goal is to practice working with real-world APIs, handling authentication securely, and performing meaningful data analysis.
